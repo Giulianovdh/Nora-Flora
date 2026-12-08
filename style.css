@@ -65,39 +65,39 @@ footer h3 {
 .cactus {
   position: absolute;
   top: 80px;
-  left: 650px;
-  width: 200px;
-  height: 220px;
+  left: 194px;
+  width: 160px;
+  height: 175px;
 }
 
 .trouwbouquet {
   position: absolute;
   top: 320px;
-  left: 146px;
-  width: 342px;
+  left: 150px;
+  width: 340px;
   height: 366px;
 }
 
 .rodetulpen {
   position: absolute;
   top: 80px;
-  left: 400px;
-  width: 200px;
-  height: 220px;
+  left: 172px;
+  width: 160px;
+  height: 175px;
 }
 
 .zonnebloemen {
   position: absolute;
   top: 80px;
   left: 150px;
-  width: 200px;
-  height: 220px;
+  width: 160px;
+  height: 175px;
 }
 
 .lentebloemen {
   position: absolute;
   top: 300px;
   left: 1000px;
-  width: 200px;
-  height: 220px;
+  width: 160px;
+  height: 175px;
 }
