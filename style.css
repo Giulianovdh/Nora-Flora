@@ -77,3 +77,11 @@ footer h3 {
   width: 342px;
   height: 366px;
 }
+
+.rodetulpen {
+  position: absolute;
+  top: 127px;
+  left: 328px;
+  width: 160px;
+  height: 175px;
+}
