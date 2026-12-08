@@ -65,7 +65,23 @@ footer h3 {
 .cactus {
   position: absolute;
   top: 127px;
-  left: 510 px;
+  left: 510px;
+  width: 160px;
+  height: 175px;
+}
+
+.trouwbouquet {
+  position: absolute;
+  top: 320px;
+  left: 146px;
+  width: 342px;
+  height: 366px;
+}
+
+.rodetulpen {
+  position: absolute;
+  top: 127px;
+  left: 328px;
   width: 160px;
   height: 175px;
 }
