@@ -134,5 +134,6 @@ footer h3 {
   height: 175px;
 }
 p {
-  text-align: center;
+  margin-left: 50%; /* Begint precies op de helft van het scherm en loopt naar rechts */
 }
+
