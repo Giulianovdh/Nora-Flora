@@ -136,19 +136,19 @@ footer h3 {
 }
 
 textarea, input {
-  width: 320px;
-  padding: 15px;
-  border: none;
-  border-radius: 15px;
-  background: #f5f5e8;
-  display: block;
-  margin: 0 auto 12px;
-  font-size: 16px;
+width: 320px;
+padding: 15px;
+border: none;
+border-radius: 15px;
+background: #f5f5e8;
+display: block;
+margin: 0 auto 12px;
+font-size: 16px;
 }
 
 textarea {
-  height: 160px;
-  resize: none;
+height: 160px;
+resize: none;
 }
 
 button {
