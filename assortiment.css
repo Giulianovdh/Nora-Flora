@@ -2,23 +2,49 @@
   position: absolute;
   top: 80px;
   left: 514px;
+}
+
+.cactus,
+.lenteboquet,
+.paarseallium,
+.rodetulpen,
+.rozenbouquet,
+.vetplanten,
+.lentebloemen,
+.zonnebloemen {
   text-align: center;
 }
 
-.cactus img {
+.cactus img,
+.lenteboquet img,
+.paarseallium img,
+.rodetulpen img,
+.rozenbouquet img,
+.vetplanten img,
+.lentebloemen img,
+.zonnebloemen img {
   width: 160px;
   height: 175px;
   display: block;
 }
 
-.cactus p {
+.cactus p,
+.lenteboquet p,
+.paarseallium p,
+.rodetulpen p,
+.rozenbouquet p,
+.vetplanten p,
+.lentebloemen p,
+.zonnebloemen p {
   width: 160px;
-  height: 30px;
+  min-height: 30px;
   margin: 0;
+  padding: 5px;
+  box-sizing: border-box;
   background-color: #c8e0b0;
   color: #2a3f28;
   font-weight: bold;
-  line-height: 30px;
+  line-height: 20px;
   text-align: center;
 }
 
