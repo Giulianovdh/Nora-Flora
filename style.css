@@ -66,8 +66,17 @@ footer h3 {
   position: absolute;
   top: 80px;
   left: 514px;
+  text-align: center;
+}
+
+.cactus img {
   width: 160px;
   height: 175px;
+  display: block;
+}
+
+.cactus p {
+  margin: 5px 0 0 0;
 }
 
 .trouwbouquet {
