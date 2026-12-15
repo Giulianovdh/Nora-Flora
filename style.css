@@ -161,3 +161,21 @@ font-size: 18px;
 display: block;
 margin: 0 auto;
 }
+
+.formulier-rechts {
+position: absolute;   
+top: 40px;   
+right: 20px;          
+  
+display: flex;        
+flex-direction: column;
+gap: 10px;            
+width: 250px;          
+}
+
+.formulier-rechts textarea,
+.formulier-rechts input,
+.formulier-rechts button {
+  padding: 8px;
+  font-family: sans-serif;
+}
