@@ -166,24 +166,6 @@ footer h3 {
   width: 160px;
   height: 175px;
 }
-
-.vetplanten img {
-  width: 160px;
-  height: 175px;
-  display: block;
-}
-
-.vetplanten p {
-  width: 160px;
-  height: 30px;
-  margin: 0;
-  background-color: #c8e0b0;
-  color: #2a3f28;
-  font-weight: bold;
-  line-height: 30px;
-  text-align: center;
-}
-
 p {
   margin-left: 50%; /* Begint precies op de helft van het scherm en loopt naar rechts */
 }
