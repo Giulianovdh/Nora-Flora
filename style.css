@@ -66,16 +66,49 @@ footer h3 {
   position: absolute;
   top: 80px;
   left: 514px;
+  text-align: center;
+}
+
+.cactus img {
   width: 160px;
   height: 175px;
+  display: block;
+}
+
+.cactus p {
+  width: 160px;
+  height: 30px;
+  margin: 0;
+  background-color: #c8e0b0;
+  color: #2a3f28;
+  font-weight: bold;
+  line-height: 30px;
+  text-align: center;
 }
 
 .trouwbouquet {
   position: absolute;
   top: 320px;
   left: 150px;
+}
+
+.trouwbouquet img {
   width: 340px;
   height: 366px;
+  display: block;
+}
+
+.trouwbouquet p {
+  width: 340px;
+  min-height: 30px;
+  margin: 0;
+  padding: 5px;
+  box-sizing: border-box;
+  background-color: #c8e0b0;
+  color: #2a3f28;
+  font-weight: bold;
+  line-height: 20px;
+  text-align: center;
 }
 
 .rodetulpen {
