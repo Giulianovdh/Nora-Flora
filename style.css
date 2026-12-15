@@ -73,3 +73,65 @@ footer h3 {
 .contact-titel {
   margin-left: 41%;
 }
+
+.assortiment-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 220px));
+  justify-content: center;
+  align-items: start;
+  gap: 32px 24px;
+  width: 100%;
+  max-width: 1140px;
+  box-sizing: border-box;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.assortiment-grid > div {
+  text-align: center;
+}
+
+.assortiment-grid img {
+  display: block;
+  width: 200px;
+  height: 220px;
+  object-fit: cover;
+  margin: 0 auto;
+}
+
+.assortiment-grid p {
+  width: 200px;
+  min-height: 40px;
+  margin: 0 auto;
+  padding: 8px;
+  box-sizing: border-box;
+  background-color: #c8e0b0;
+  color: #2a3f28;
+  font-weight: bold;
+  line-height: 20px;
+  text-align: center;
+}
+
+.trouwbouquet {
+  grid-column: span 2;
+  justify-self: center;
+  width: 340px;
+  max-width: 100%;
+}
+
+.assortiment-grid .trouwbouquet img {
+  width: 340px;
+  max-width: 100%;
+  height: auto;
+}
+
+.assortiment-grid .trouwbouquet p {
+  width: 100%;
+}
+
+@media (max-width: 520px) {
+  .trouwbouquet {
+    grid-column: auto;
+  }
+}
+
