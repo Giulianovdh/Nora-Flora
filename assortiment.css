@@ -1,45 +1,33 @@
-.cactus {
-  position: absolute;
-  top: 80px;
-  left: 514px;
+.assortiment-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 220px));
+  justify-content: center;
+  align-items: start;
+  gap: 32px 24px;
+  width: 100%;
+  max-width: 1140px;
+  box-sizing: border-box;
+  margin: 0 auto;
+  padding: 40px 20px;
 }
 
-.cactus,
-.lenteboquet,
-.paarseallium,
-.rodetulpen,
-.rozenbouquet,
-.vetplanten,
-.lentebloemen,
-.zonnebloemen {
+.assortiment-grid > div {
   text-align: center;
 }
 
-.cactus img,
-.lenteboquet img,
-.paarseallium img,
-.rodetulpen img,
-.rozenbouquet img,
-.vetplanten img,
-.lentebloemen img,
-.zonnebloemen img {
-  width: 160px;
-  height: 175px;
+.assortiment-grid img {
   display: block;
+  width: 200px;
+  height: 220px;
+  object-fit: cover;
+  margin: 0 auto;
 }
 
-.cactus p,
-.lenteboquet p,
-.paarseallium p,
-.rodetulpen p,
-.rozenbouquet p,
-.vetplanten p,
-.lentebloemen p,
-.zonnebloemen p {
-  width: 160px;
-  min-height: 30px;
-  margin: 0;
-  padding: 5px;
+.assortiment-grid p {
+  width: 200px;
+  min-height: 40px;
+  margin: 0 auto;
+  padding: 8px;
   box-sizing: border-box;
   background-color: #c8e0b0;
   color: #2a3f28;
@@ -49,82 +37,24 @@
 }
 
 .trouwbouquet {
-  position: absolute;
-  top: 320px;
-  left: 150px;
-}
-
-.trouwbouquet img {
+  grid-column: span 2;
+  justify-self: center;
   width: 340px;
-  height: 366px;
-  display: block;
+  max-width: 100%;
 }
 
-.trouwbouquet p {
+.assortiment-grid .trouwbouquet img {
   width: 340px;
-  min-height: 30px;
-  margin: 0;
-  padding: 5px;
-  box-sizing: border-box;
-  background-color: #c8e0b0;
-  color: #2a3f28;
-  font-weight: bold;
-  line-height: 20px;
-  text-align: center;
+  max-width: 100%;
+  height: auto;
 }
 
-.rodetulpen {
-  position: absolute;
-  top: 80px;
-  left: 332px;
-  width: 160px;
-  height: 175px;
+.assortiment-grid .trouwbouquet p {
+  width: 100%;
 }
 
-.zonnebloemen {
-  position: absolute;
-  top: 80px;
-  left: 150px;
-  width: 160px;
-  height: 175px;
-}
-
-.lentebloemen {
-  position: absolute;
-  top: 564px;
-  left: 696px;
-  width: 160px;
-  height: 175px;
-}
-
-.lenteboquet {
-  position: absolute;
-  top: 80px;
-  left: 696px;
-  width: 160px;
-  height: 175px;
-}
-
-.paarseallium {
-  position: absolute;
-  top: 322px;
-  left: 514px;
-  width: 160px;
-  height: 175px;
-}
-
-.rozenbouquet {
-  position: absolute;
-  top: 322px;
-  left: 696px;
-  width: 160px;
-  height: 175px;
-}
-
-.vetplanten {
-  position: absolute;
-  top: 564px;
-  left: 514px;
-  width: 160px;
-  height: 175px;
+@media (max-width: 520px) {
+  .trouwbouquet {
+    grid-column: auto;
+  }
 }
