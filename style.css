@@ -94,6 +94,17 @@ footer h3 {
   height: 366px;
 }
 
+.trouwbouquet p {
+  width: 340px;
+  height: 30px;
+  margin: 0;
+  background-color: #c8e0b0;
+  color: #2a3f28;
+  font-weight: bold;
+  line-height: 30px;
+  text-align: center;
+}
+
 .rodetulpen {
   position: absolute;
   top: 80px;
