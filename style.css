@@ -164,8 +164,7 @@ margin: 0 auto;
 
 .formulier-rechts {
 position: absolute;   
-top: 20px;   
-right: 10px;          
+margin-left: 40%;        
   
 display: flex;        
 flex-direction: column;
