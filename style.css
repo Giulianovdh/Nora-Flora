@@ -90,18 +90,24 @@ footer h3 {
   position: absolute;
   top: 320px;
   left: 150px;
+}
+
+.trouwbouquet img {
   width: 340px;
   height: 366px;
+  display: block;
 }
 
 .trouwbouquet p {
   width: 340px;
-  height: 30px;
+  min-height: 30px;
   margin: 0;
+  padding: 5px;
+  box-sizing: border-box;
   background-color: #c8e0b0;
   color: #2a3f28;
   font-weight: bold;
-  line-height: 30px;
+  line-height: 20px;
   text-align: center;
 }
 
